@@ -1,0 +1,7 @@
+C:\Users\DEYNER\Downloads\SEMANA 4 C#\EJERCICIO_4\bin\Debug\EJERCICIO_4.exe.config
+C:\Users\DEYNER\Downloads\SEMANA 4 C#\EJERCICIO_4\bin\Debug\EJERCICIO_4.exe
+C:\Users\DEYNER\Downloads\SEMANA 4 C#\EJERCICIO_4\bin\Debug\EJERCICIO_4.pdb
+C:\Users\DEYNER\Downloads\SEMANA 4 C#\EJERCICIO_4\obj\Debug\EJERCICIO_4.csproj.AssemblyReference.cache
+C:\Users\DEYNER\Downloads\SEMANA 4 C#\EJERCICIO_4\obj\Debug\EJERCICIO_4.csproj.CoreCompileInputs.cache
+C:\Users\DEYNER\Downloads\SEMANA 4 C#\EJERCICIO_4\obj\Debug\EJERCICIO_4.exe
+C:\Users\DEYNER\Downloads\SEMANA 4 C#\EJERCICIO_4\obj\Debug\EJERCICIO_4.pdb
